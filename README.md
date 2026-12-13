@@ -14,29 +14,7 @@
 
 ### `01 // STUDIO PROFILE`
 
-```ts
-export const faiqaArooj = {
-  handle: "@faiqaarooj",
-  mission: "Solve real-world problems with bold engineering and intentional design.",
-  highlights: {
-    award: "Hacktoberfest Winner — Best Use of DNotifier (DevFlow AI)",
-    internship: "AI Intern @ DecodeLabs (Batch 2026 — 4 projects built from scratch)",
-  },
-  leadership: [
-    "Leader @ Amazon Web Services (AWS-SBG-LGU)",
-    "Design & Social Media Team Lead @ Bugfolio",
-    "Design Lead @ SE-Tech Society",
-    "Creative Co-Lead @ Google Developer Groups (GDG)",
-  ],
-  craft: [
-    "Full-Stack (MERN / TypeScript)",
-    "AI & Computer Vision (Python / PyTorch / MediaPipe)",
-    "3D WebGL (Three.js)",
-    "C++",
-    "UI/UX & Brand Systems",
-  ],
-};
-```
+<img width="100%" src="./profile-card.svg" alt="Faiqa Arooj — Studio Profile Dashboard" />
 
 ---
 
