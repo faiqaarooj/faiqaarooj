@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Editorial Dark & Gold Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1a1a1a&height=190&section=header&text=FAIQA%20AROOJ&fontSize=54&fontColor=f4c453&fontAlignY=40&desc=Creative%20Engineer%20%E2%80%A2%20AI%20Builder%20%E2%80%A2%20UI%2FUX%20%26%20Brand%20Lead&descAlignY=66&descColor=d4d4d8&animation=fadeIn" alt="Faiqa Arooj Banner" />
+<!-- Retro CRT Pixel-Art Schematic Banner -->
+<img width="100%" src="./banner.svg" alt="FAIQA v2.0 — Retro Technical Schematic Banner" />
 
 <!-- Animated Role Ticker -->
 <a href="https://github.com/faiqaarooj">
